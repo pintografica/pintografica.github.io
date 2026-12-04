@@ -1,221 +1,266 @@
-
-
 <title>Pintográfica</title>
-<meta name="claude:viewport-fit-sides" content="cover">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="assets/styles.css">
+<meta name="claude:viewport-fit-sides" content="cover" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" />
+<link rel="stylesheet" href="assets/styles.css" />
 
 <script src="javascript.js"></script>
 
-
 <!-- ==================== CABECERA ==================== -->
 <header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="#inicio">pinto<span>gráfica</span></a>
-    <nav class="nav" aria-label="Principal">
-      <a href="#portfolio">Portfolio</a>
-      <a href="#sobre-mi">Sobre mí</a>
-      <a href="#contacto">Contacto</a>
-    </nav>
-  </div>
+    <div class="wrap">
+        <a class="brand" href="#inicio">pinto<span>gráfica</span></a>
+        <nav class="nav" aria-label="Principal">
+            <a href="#portfolio">Portfolio</a>
+            <a href="#sobre-mi">Sobre mí</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </div>
 </header>
 
 <main>
-  <!-- ==================== 1. HERO ==================== -->
-  <section class="hero" id="inicio">
-    <div class="wrap">
-      <div>
-        <p class="eyebrow">Isabela Pinto · Portafolio</p>
-        <h1>Diseño con <em>color</em>, código y movimiento.</h1>
-        <p class="lead">Soy diseñadora gráfica en formación. Creo identidades, páginas web y animaciones para marcas que quieren verse bien y hablar claro.</p>
-        <div class="actions">
-          <a class="btn" href="#contacto">Hablemos por WhatsApp</a>
-          <a class="btn ghost" href="#portfolio">Ver proyectos</a>
+    <!-- ==================== 1. HERO ==================== -->
+    <section class="hero" id="inicio">
+        <div class="wrap">
+            <div>
+                <p class="eyebrow">Isabela Pinto · Portafolio</p>
+                <h1>Diseño con <em>color</em>, código y movimiento.</h1>
+                <p class="lead">Soy diseñadora gráfica en formación. Creo identidades, páginas web y animaciones para marcas que quieren verse bien y hablar claro.</p>
+                <div class="actions">
+                    <a class="btn" href="#contacto">Hablemos por WhatsApp</a>
+                    <a class="btn ghost" href="#portfolio">Ver proyectos</a>
+                </div>
+                <ul class="roles" aria-label="Lo que hago">
+                    <li>Diseño gráfico</li>
+                    <li>Desarrollo web</li>
+                    <li>Animación</li>
+                </ul>
+            </div>
+            <!-- Carta de color decorativa -->
+            <aside class="swatch-card" aria-hidden="true">
+                <div class="swatch rosa"><small>Color 01</small><b>Rosa Pinto</b></div>
+                <div class="swatch verde"><small>Color 02</small><b>Verde Botella</b></div>
+                <p class="caption">Paleta de marca · pintográfica</p>
+            </aside>
         </div>
-        <ul class="roles" aria-label="Lo que hago">
-          <li>Diseño gráfico</li><li>Desarrollo web</li><li>Animación</li>
-        </ul>
-      </div>
-      <!-- Carta de color decorativa -->
-      <aside class="swatch-card" aria-hidden="true">
-        <div class="swatch rosa"><small>Color 01</small><b>Rosa Pinto</b></div>
-        <div class="swatch verde"><small>Color 02</small><b>Verde Botella</b></div>
-        <p class="caption">Paleta de marca · pintográfica</p>
-      </aside>
-    </div>
-  </section>
+    </section>
 
-  <!-- ==================== 2. PORTFOLIO ==================== -->
-  <section class="block" id="portfolio">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <p class="eyebrow">Portfolio</p>
-        <h2>Proyectos que muestran cómo trabajo</h2>
-        <p>Filtra por área. Cada pieza es un ejemplo de lo que puedo hacer por tu marca.</p>
-      </div>
+    <!-- ==================== 2. PORTFOLIO ==================== -->
+    <section class="block" id="portfolio">
+        <div class="wrap">
+            <div class="section-head reveal">
+                <p class="eyebrow">Portfolio</p>
+                <h2>Proyectos que muestran cómo trabajo</h2>
+                <p>Filtra por área. Cada pieza es un ejemplo de lo que puedo hacer por tu marca.</p>
+            </div>
 
-      <!-- Filtros (se controlan con JavaScript, ver más abajo) -->
-      <div class="filters reveal" role="group" aria-label="Filtrar proyectos">
-        <button class="chip" type="button" data-filter="todos" aria-pressed="true">Todos</button>
-        <button class="chip" type="button" data-filter="grafico" aria-pressed="false">Diseño gráfico</button>
-        <button class="chip" type="button" data-filter="web" aria-pressed="false">Web</button>
-        <button class="chip" type="button" data-filter="animacion" aria-pressed="false">Animación</button>
-      </div>
+            <!-- Filtros (se controlan con JavaScript, ver más abajo) -->
+            <div class="filters reveal" role="group" aria-label="Filtrar proyectos">
+                <button class="chip" type="button" data-filter="todos" aria-pressed="true">Todos</button>
+                <button class="chip" type="button" data-filter="grafico" aria-pressed="false">Diseño gráfico</button>
+                <button class="chip" type="button" data-filter="web" aria-pressed="false">Web</button>
+                <button class="chip" type="button" data-filter="animacion" aria-pressed="false">Animación</button>
+            </div>
 
-      <div class="grid" id="grid">
-        <!-- Para añadir un proyecto: copia una <article class="card"> y cambia data-cat, el título y el texto.
+            <div class="grid" id="grid">
+                <!-- Para añadir un proyecto: copia una <article class="card"> y cambia data-cat, el título y el texto.
              Para usar una imagen real, sustituye el <svg> por <img src="..." alt="..."> -->
 
-        <article class="card reveal" data-cat="grafico">
-          <svg viewBox="0 0 400 300" role="img" aria-label="Logotipo con círculo rosa y letra P verde">
-            <rect class="s-soft" width="400" height="300"/>
-            <circle class="s-pink" cx="200" cy="150" r="92"/>
-            <path class="s-line" d="M178 208V98h34a28 28 0 0 1 0 56h-34"/>
-            <circle class="s-green" cx="292" cy="70" r="16"/>
-          </svg>
-          <div class="meta"><span class="tag">Diseño gráfico</span><h3>Marca para una cafetería</h3><p>Logotipo, paleta y tipografía para una identidad cercana.</p></div>
-        </article>
+                <article class="card reveal" data-cat="grafico">
+                    <svg viewBox="0 0 400 300" role="img" aria-label="Logotipo con círculo rosa y letra P verde">
+                        <rect class="s-soft" width="400" height="300" />
+                        <circle class="s-pink" cx="200" cy="150" r="92" />
+                        <path class="s-line" d="M178 208V98h34a28 28 0 0 1 0 56h-34" />
+                        <circle class="s-green" cx="292" cy="70" r="16" />
+                    </svg>
+                    <div class="meta">
+                        <span class="tag">Diseño gráfico</span>
+                        <h3>Marca para una cafetería</h3>
+                        <p>Logotipo, paleta y tipografía para una identidad cercana.</p>
+                    </div>
+                </article>
 
-        <article class="card reveal" data-cat="web" data-delay="1">
-          <svg viewBox="0 0 400 300" role="img" aria-label="Maqueta de página web en rosa y verde">
-            <rect class="s-green" width="400" height="300"/>
-            <rect class="s-bg" x="40" y="40" width="320" height="220" rx="14"/>
-            <rect class="s-pink" x="40" y="40" width="320" height="30" rx="14"/>
-            <rect class="s-green" x="64" y="96" width="150" height="16" rx="8"/>
-            <rect class="s-soft" x="64" y="124" width="190" height="10" rx="5"/>
-            <rect class="s-soft" x="64" y="144" width="160" height="10" rx="5"/>
-            <rect class="s-pink" x="64" y="176" width="80" height="26" rx="13"/>
-            <rect class="s-soft" x="250" y="96" width="86" height="130" rx="10"/>
-          </svg>
-          <div class="meta"><span class="tag">Web</span><h3>Landing de una tienda</h3><p>Página responsive pensada para convertir visitas en mensajes.</p></div>
-        </article>
+                <article class="card reveal" data-cat="web" data-delay="1">
+                    <svg viewBox="0 0 400 300" role="img" aria-label="Maqueta de página web en rosa y verde">
+                        <rect class="s-green" width="400" height="300" />
+                        <rect class="s-bg" x="40" y="40" width="320" height="220" rx="14" />
+                        <rect class="s-pink" x="40" y="40" width="320" height="30" rx="14" />
+                        <rect class="s-green" x="64" y="96" width="150" height="16" rx="8" />
+                        <rect class="s-soft" x="64" y="124" width="190" height="10" rx="5" />
+                        <rect class="s-soft" x="64" y="144" width="160" height="10" rx="5" />
+                        <rect class="s-pink" x="64" y="176" width="80" height="26" rx="13" />
+                        <rect class="s-soft" x="250" y="96" width="86" height="130" rx="10" />
+                    </svg>
+                    <div class="meta">
+                        <span class="tag">Web</span>
+                        <h3>Landing de una tienda</h3>
+                        <p>Página responsive pensada para convertir visitas en mensajes.</p>
+                    </div>
+                </article>
 
-        <article class="card reveal" data-cat="animacion" data-delay="2">
-          <svg viewBox="0 0 400 300" role="img" aria-label="Fotogramas de una pelota rebotando">
-            <rect class="s-pink" width="400" height="300"/>
-            <path class="s-line" d="M40 250h320" opacity=".35"/>
-            <circle class="s-green" cx="80" cy="220" r="22" opacity=".3"/>
-            <circle class="s-green" cx="150" cy="110" r="22" opacity=".5"/>
-            <circle class="s-green" cx="220" cy="60" r="22" opacity=".75"/>
-            <circle class="s-green" cx="290" cy="130" r="22"/>
-            <path class="s-line" stroke-dasharray="2 14" d="M80 220C120 60 260 20 290 130"/>
-          </svg>
-          <div class="meta"><span class="tag">Animación</span><h3>Loop de bienvenida</h3><p>Animación 2D corta para redes, pensada para repetirse sin cortes.</p></div>
-        </article>
+                <article class="card reveal" data-cat="animacion" data-delay="2">
+                    <svg viewBox="0 0 400 300" role="img" aria-label="Fotogramas de una pelota rebotando">
+                        <rect class="s-pink" width="400" height="300" />
+                        <path class="s-line" d="M40 250h320" opacity=".35" />
+                        <circle class="s-green" cx="80" cy="220" r="22" opacity=".3" />
+                        <circle class="s-green" cx="150" cy="110" r="22" opacity=".5" />
+                        <circle class="s-green" cx="220" cy="60" r="22" opacity=".75" />
+                        <circle class="s-green" cx="290" cy="130" r="22" />
+                        <path class="s-line" stroke-dasharray="2 14" d="M80 220C120 60 260 20 290 130" />
+                    </svg>
+                    <div class="meta">
+                        <span class="tag">Animación</span>
+                        <h3>Loop de bienvenida</h3>
+                        <p>Animación 2D corta para redes, pensada para repetirse sin cortes.</p>
+                    </div>
+                </article>
 
-        <article class="card reveal" data-cat="grafico">
-          <svg viewBox="0 0 400 300" role="img" aria-label="Cartel con formas geométricas">
-            <rect class="s-green" width="400" height="300"/>
-            <rect class="s-pink" x="110" y="30" width="180" height="240" rx="10"/>
-            <circle class="s-green" cx="200" cy="120" r="46"/>
-            <rect class="s-bg" x="136" y="196" width="128" height="12" rx="6"/>
-            <rect class="s-bg" x="152" y="220" width="96" height="10" rx="5" opacity=".7"/>
-          </svg>
-          <div class="meta"><span class="tag">Diseño gráfico</span><h3>Cartel de evento</h3><p>Composición tipográfica para un evento cultural.</p></div>
-        </article>
+                <article class="card reveal" data-cat="grafico">
+                    <svg viewBox="0 0 400 300" role="img" aria-label="Cartel con formas geométricas">
+                        <rect class="s-green" width="400" height="300" />
+                        <rect class="s-pink" x="110" y="30" width="180" height="240" rx="10" />
+                        <circle class="s-green" cx="200" cy="120" r="46" />
+                        <rect class="s-bg" x="136" y="196" width="128" height="12" rx="6" />
+                        <rect class="s-bg" x="152" y="220" width="96" height="10" rx="5" opacity=".7" />
+                    </svg>
+                    <div class="meta">
+                        <span class="tag">Diseño gráfico</span>
+                        <h3>Cartel de evento</h3>
+                        <p>Composición tipográfica para un evento cultural.</p>
+                    </div>
+                </article>
 
-        <article class="card reveal" data-cat="web" data-delay="1">
-          <svg viewBox="0 0 400 300" role="img" aria-label="Pantalla de móvil con tarjetas">
-            <rect class="s-soft" width="400" height="300"/>
-            <rect class="s-green" x="138" y="24" width="124" height="252" rx="22"/>
-            <rect class="s-bg" x="148" y="44" width="104" height="212" rx="12"/>
-            <rect class="s-pink" x="158" y="56" width="84" height="46" rx="8"/>
-            <rect class="s-soft" x="158" y="112" width="84" height="46" rx="8"/>
-            <rect class="s-pink" x="158" y="168" width="84" height="46" rx="8" opacity=".6"/>
-          </svg>
-          <div class="meta"><span class="tag">Web</span><h3>Portafolio para fotógrafa</h3><p>Galería ligera que se ve bien en móvil y en escritorio.</p></div>
-        </article>
+                <article class="card reveal" data-cat="web" data-delay="1">
+                    <svg viewBox="0 0 400 300" role="img" aria-label="Pantalla de móvil con tarjetas">
+                        <rect class="s-soft" width="400" height="300" />
+                        <rect class="s-green" x="138" y="24" width="124" height="252" rx="22" />
+                        <rect class="s-bg" x="148" y="44" width="104" height="212" rx="12" />
+                        <rect class="s-pink" x="158" y="56" width="84" height="46" rx="8" />
+                        <rect class="s-soft" x="158" y="112" width="84" height="46" rx="8" />
+                        <rect class="s-pink" x="158" y="168" width="84" height="46" rx="8" opacity=".6" />
+                    </svg>
+                    <div class="meta">
+                        <span class="tag">Web</span>
+                        <h3>Portafolio para fotógrafa</h3>
+                        <p>Galería ligera que se ve bien en móvil y en escritorio.</p>
+                    </div>
+                </article>
 
-        <article class="card reveal" data-cat="animacion" data-delay="2">
-          <svg viewBox="0 0 400 300" role="img" aria-label="Logotipo con ondas animadas">
-            <rect class="s-green" width="400" height="300"/>
-            <circle cx="200" cy="150" r="40" class="s-pink"/>
-            <circle cx="200" cy="150" r="75" fill="none" stroke="var(--pink)" stroke-width="5" opacity=".7"/>
-            <circle cx="200" cy="150" r="110" fill="none" stroke="var(--pink)" stroke-width="5" opacity=".4"/>
-            <circle cx="200" cy="150" r="145" fill="none" stroke="var(--pink)" stroke-width="5" opacity=".2"/>
-          </svg>
-          <div class="meta"><span class="tag">Animación</span><h3>Logo en movimiento</h3><p>Entrada animada de marca para vídeos y presentaciones.</p></div>
-        </article>
-      </div>
-      <p class="note">Estos son proyectos de ejemplo. Sustitúyelos por tus trabajos reales cuando los tengas.</p>
-    </div>
-  </section>
-
-  <!-- ==================== 3. SOBRE MÍ ==================== -->
-  <section class="block" id="sobre-mi">
-    <div class="wrap about">
-      <div class="portrait reveal" role="img" aria-label="Espacio para la foto o ilustración de Isabela"><span>IP</span></div>
-      <div class="about-text reveal" data-delay="1">
-        <p class="eyebrow">Sobre mí</p>
-        <h2 style="font-size: var(--step-2)">Hola, soy Isabela.</h2>
-        <p>Estoy formándome como <strong>diseñadora gráfica</strong>, y también aprendo <strong>desarrollo web</strong> y <strong>animación</strong>. Me gusta unir las tres cosas: una identidad bien pensada, una web que funcione en cualquier pantalla y un poco de movimiento para darle vida.</p>
-        <p>Trabajo de forma cercana y clara. Te explico cada paso, te enseño avances y cuido que el resultado sea fiel a lo que tu marca quiere contar.</p>
-        <div class="skills">
-          <div class="skill"><h3>Diseño gráfico</h3><ul><li>Identidad visual</li><li>Tipografía y color</li><li>Ilustración</li></ul></div>
-          <div class="skill"><h3>Desarrollo web</h3><ul><li>HTML y CSS</li><li>JavaScript</li><li>Diseño responsive</li></ul></div>
-          <div class="skill"><h3>Animación</h3><ul><li>Motion graphics</li><li>Animación 2D</li><li>Storyboard</li></ul></div>
+                <article class="card reveal" data-cat="animacion" data-delay="2">
+                    <svg viewBox="0 0 400 300" role="img" aria-label="Logotipo con ondas animadas">
+                        <rect class="s-green" width="400" height="300" />
+                        <circle cx="200" cy="150" r="40" class="s-pink" />
+                        <circle cx="200" cy="150" r="75" fill="none" stroke="var(--pink)" stroke-width="5" opacity=".7" />
+                        <circle cx="200" cy="150" r="110" fill="none" stroke="var(--pink)" stroke-width="5" opacity=".4" />
+                        <circle cx="200" cy="150" r="145" fill="none" stroke="var(--pink)" stroke-width="5" opacity=".2" />
+                    </svg>
+                    <div class="meta">
+                        <span class="tag">Animación</span>
+                        <h3>Logo en movimiento</h3>
+                        <p>Entrada animada de marca para vídeos y presentaciones.</p>
+                    </div>
+                </article>
+            </div>
+            <p class="note">Estos son proyectos de ejemplo. Sustitúyelos por tus trabajos reales cuando los tengas.</p>
         </div>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ==================== 4. CONTACTO ==================== -->
-  <section class="block" id="contacto">
-    <div class="wrap contact">
-      <div class="contact-intro reveal">
-        <p class="eyebrow">Contacto</p>
-        <h2 style="font-size: var(--step-2)">Cuéntame tu idea</h2>
-        <p>Rellena el formulario y se abrirá WhatsApp con tu mensaje listo para enviarme. Respondo en cuanto puedo.</p>
-        <!-- Para cambiar el número, edita WHATSAPP_NUMBER en el script del final -->
-        <p class="wa-number">WhatsApp: <span id="waShown">+34 600 000 000</span>
-          <button class="chip" type="button" id="copyNumber">Copiar número</button></p>
-      </div>
+    <!-- ==================== 3. SOBRE MÍ ==================== -->
+    <section class="block" id="sobre-mi">
+        <div class="wrap about">
+            <div class="portrait reveal" role="img" aria-label="Espacio para la foto o ilustración de Isabela"><span>IP</span></div>
+            <div class="about-text reveal" data-delay="1">
+                <p class="eyebrow">Sobre mí</p>
+                <h2 style="font-size: var(--step-2)">Hola, soy Isabela.</h2>
+                <p>Estoy formándome como <strong>diseñadora gráfica</strong>, y también aprendo <strong>desarrollo web</strong> y <strong>animación</strong>. Me gusta unir las tres cosas: una identidad bien pensada, una web que funcione en cualquier pantalla y un poco de movimiento para darle vida.</p>
+                <p>Trabajo de forma cercana y clara. Te explico cada paso, te enseño avances y cuido que el resultado sea fiel a lo que tu marca quiere contar.</p>
+                <div class="skills">
+                    <div class="skill">
+                        <h3>Diseño gráfico</h3>
+                        <ul>
+                            <li>Identidad visual</li>
+                            <li>Tipografía y color</li>
+                            <li>Ilustración</li>
+                        </ul>
+                    </div>
+                    <div class="skill">
+                        <h3>Desarrollo web</h3>
+                        <ul>
+                            <li>HTML y CSS</li>
+                            <li>JavaScript</li>
+                            <li>Diseño responsive</li>
+                        </ul>
+                    </div>
+                    <div class="skill">
+                        <h3>Animación</h3>
+                        <ul>
+                            <li>Motion graphics</li>
+                            <li>Animación 2D</li>
+                            <li>Storyboard</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-      <form class="form reveal" id="contactForm" novalidate data-delay="1">
-        <div class="field">
-          <label for="nombre">Tu nombre</label>
-          <input id="nombre" name="nombre" type="text" autocomplete="name" placeholder="Ej. Laura Gómez" required>
-          <span class="error" id="errNombre" aria-live="polite"></span>
+    <!-- ==================== 4. CONTACTO ==================== -->
+    <section class="block" id="contacto">
+        <div class="wrap contact">
+            <div class="contact-intro reveal">
+                <p class="eyebrow">Contacto</p>
+                <h2 style="font-size: var(--step-2)">Cuéntame tu idea</h2>
+                <p>Rellena el formulario y se abrirá WhatsApp con tu mensaje listo para enviarme. Respondo en cuanto puedo.</p>
+                <!-- Para cambiar el número, edita WHATSAPP_NUMBER en el script del final -->
+                <p class="wa-number">WhatsApp: <span id="waShown">+34 600 000 000</span> <button class="chip" type="button" id="copyNumber">Copiar número</button></p>
+            </div>
+
+            <form class="form reveal" id="contactForm" novalidate data-delay="1">
+                <div class="field">
+                    <label for="nombre">Tu nombre</label>
+                    <input id="nombre" name="nombre" type="text" autocomplete="name" placeholder="Ej. Laura Gómez" required />
+                    <span class="error" id="errNombre" aria-live="polite"></span>
+                </div>
+                <div class="field">
+                    <label for="servicio">¿Qué necesitas?</label>
+                    <select id="servicio" name="servicio">
+                        <option>Diseño gráfico (logo, marca, cartel)</option>
+                        <option>Página web</option>
+                        <option>Animación</option>
+                        <option>Otra cosa</option>
+                    </select>
+                </div>
+                <div class="field">
+                    <label for="mensaje">Tu mensaje</label>
+                    <textarea id="mensaje" name="mensaje" placeholder="Cuéntame brevemente tu proyecto y para cuándo lo necesitas." required></textarea>
+                    <span class="error" id="errMensaje" aria-live="polite"></span>
+                </div>
+                <button class="btn" type="submit">Preparar mensaje de WhatsApp</button>
+                <!-- Aquí aparece el enlace final tras enviar el formulario -->
+                <div class="result" id="result" hidden>
+                    <p>Tu mensaje está listo. Pulsa el botón para abrirlo en WhatsApp y enviarlo desde ahí.</p>
+                    <div class="preview" id="preview"></div>
+                    <a class="btn" id="waLink" href="#" target="_blank" rel="noopener">Abrir WhatsApp</a>
+                </div>
+            </form>
         </div>
-        <div class="field">
-          <label for="servicio">¿Qué necesitas?</label>
-          <select id="servicio" name="servicio">
-            <option>Diseño gráfico (logo, marca, cartel)</option>
-            <option>Página web</option>
-            <option>Animación</option>
-            <option>Otra cosa</option>
-          </select>
-        </div>
-        <div class="field">
-          <label for="mensaje">Tu mensaje</label>
-          <textarea id="mensaje" name="mensaje" placeholder="Cuéntame brevemente tu proyecto y para cuándo lo necesitas." required></textarea>
-          <span class="error" id="errMensaje" aria-live="polite"></span>
-        </div>
-        <button class="btn" type="submit">Preparar mensaje de WhatsApp</button>
-        <!-- Aquí aparece el enlace final tras enviar el formulario -->
-        <div class="result" id="result" hidden>
-          <p>Tu mensaje está listo. Pulsa el botón para abrirlo en WhatsApp y enviarlo desde ahí.</p>
-          <div class="preview" id="preview"></div>
-          <a class="btn" id="waLink" href="#" target="_blank" rel="noopener">Abrir WhatsApp</a>
-        </div>
-      </form>
-    </div>
-  </section>
+    </section>
 </main>
 
 <!-- ==================== 5. FOOTER ==================== -->
 <footer class="site-footer">
-  <div class="wrap">
-    <a class="brand" href="#inicio">pinto<span>gráfica</span></a>
-    <!-- Sustituye cada enlace por tu perfil real -->
-    <ul class="socials">
-      <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
-      <li><a href="https://www.behance.net/" target="_blank" rel="noopener">Behance</a></li>
-      <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
-      <li><a href="https://wa.me/34600000000" target="_blank" rel="noopener">WhatsApp</a></li>
-    </ul>
-    <small>© 2026 Isabela Pinto. Diseño gráfico, web y animación.</small>
-  </div>
+    <div class="wrap">
+        <a class="brand" href="#inicio">pinto<span>gráfica</span></a>
+        <!-- Sustituye cada enlace por tu perfil real -->
+        <ul class="socials">
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.behance.net/" target="_blank" rel="noopener">Behance</a></li>
+            <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://wa.me/34600000000" target="_blank" rel="noopener">WhatsApp</a></li>
+        </ul>
+        <small
+            ><p>© 2026 Isabela Pinto. Código bajo <a href="LICENSE">Apache 2.0</a>. Diseños y marca: todos los derechos reservados.</p></small
+        >
+    </div>
 </footer>
