@@ -11,6 +11,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap">
 
+  <!-- Ruta al favicon -->
+        <link rel="icon" type="image/svg+xml" href="assets/svg/logo-pintografica-flavicon.svg" />
   <!-- Tu hoja de estilos (el diseño: colores, tamaños, posiciones) -->
   <link rel="stylesheet" href="assets/styles.css">
 </head>
@@ -22,7 +24,10 @@
   <!-- <header> = parte superior de la página, con el logo y el menú -->
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="#inicio">pinto<span>gráfica</span></a>
+      <a class="brand" href="#inicio" aria-label="pintográfica, ir al inicio">
+        <img class="logo logo-claro-tema" src="assets/svg/logo-pintografica.svg" alt="pintográfica" width="1520" height="680">
+        <img class="logo logo-oscuro-tema" src="assets/svg/logo-pintografica-claro.svg" alt="" width="1520" height="680">
+      </a>
       <!-- <nav> = menú de navegación. Cada enlace lleva a una sección usando su id (#portfolio, etc.) -->
       <nav class="nav" aria-label="Principal">
         <a href="#portfolio">Portfolio</a>
@@ -252,7 +257,7 @@
 
           <!-- Para cambiar el número de WhatsApp, edita WHATSAPP_NUMBER y WHATSAPP_VISIBLE
                al principio del archivo javascript.js -->
-          <p class="wa-number">WhatsApp: <span id="waShown">+34 600 000 000</span>
+          <p class="wa-number">WhatsApp: <span id="waShown">+34 641 394 173</span>
             <button class="chip" type="button" id="copyNumber">Copiar número</button>
           </p>
         </div>
@@ -301,7 +306,9 @@
   <!-- ==================== 5. FOOTER (pie de página) ==================== -->
   <footer class="site-footer">
     <div class="wrap">
-      <a class="brand" href="#inicio">pinto<span>gráfica</span></a>
+      <a class="brand" href="#inicio" aria-label="pintográfica, ir al inicio">
+        <img class="logo" src="assets/svg/logo-pintografica-claro.svg" alt="pintográfica" width="1520" height="680">
+      </a>
 
       <!-- Sustituye cada enlace por tu perfil real.
            target="_blank" abre el enlace en otra pestaña; rel="noopener" lo hace más seguro -->
@@ -312,7 +319,7 @@
         <li><a href="https://wa.me/34641394173" target="_blank" rel="noopener">WhatsApp</a></li>
       </ul>
 
-      <small>© 2026 Isabela Pinto. Código bajo <a href="LICENSE">Apache 2.0</a>. Diseños y marca: todos los derechos reservados.</smal>
+      <small>© 2026 Isabela Pinto. Código bajo <a href="LICENSE">Apache 2.0</a>. Diseños y marca: todos los derechos reservados.</small>
     </div>
   </footer>
 

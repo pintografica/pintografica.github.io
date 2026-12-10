@@ -145,8 +145,32 @@ a {
     text-decoration: none;
     letter-spacing: -0.03em;
 }
-.brand span {
-    color: var(--pink-ink);
+.brand {
+    display: inline-flex;
+    align-items: center;
+}
+.brand .logo {
+    display: block;
+    height: 46px;
+    width: auto;
+}
+/* Cabecera: logo con texto negro en claro, logo con texto crema en oscuro */
+.logo-oscuro-tema {
+    display: none !important;
+}
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .logo-claro-tema {
+        display: none !important;
+    }
+    :root:not([data-theme="light"]) .logo-oscuro-tema {
+        display: block !important;
+    }
+}
+:root[data-theme="dark"] .logo-claro-tema {
+    display: none !important;
+}
+:root[data-theme="dark"] .logo-oscuro-tema {
+    display: block !important;
 }
 .nav {
     display: flex;
@@ -580,8 +604,8 @@ form.form {
     padding: 36px clamp(24px, 5vw, 56px);
     padding-bottom: calc(36px + env(safe-area-inset-bottom, 0px));
 }
-.site-footer .brand span {
-    color: var(--pink);
+.site-footer .brand .logo {
+    height: 64px;
 }
 .socials {
     display: flex;
